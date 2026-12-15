@@ -49,8 +49,8 @@ Me interesan la analítica de negocio, la automatización y los modelos que se p
 
 ## 📚 Ejercicios académicos
 
-- [Accidentabilidad_Madrid](https://github.com/cvaldesm1984/Accidentabilidad_Madrid): análisis exploratorio de los accidentes de tráfico de Madrid entre 2019 y 2024.
-- [Prediccion-de-precios-de-vuelos_ML](https://github.com/cvaldesm1984/Prediccion-de-precios-de-vuelos_ML): modelo para estimar el precio de billetes de avión.
+- [Accidentabilidad_Madrid](https://github.com/cvaldesm1984/Accidentabilidad_Madrid): **¿A qué horas es más peligroso circular por Madrid y qué cambia cuando hay alcohol de por medio?** Análisis exploratorio de unos 112.000 accidentes registrados por la Policía Municipal entre 2019 y 2024: horas punta, alcohol y drogas, meteorología, fallecidos y distritos.
+- [Prediccion-de-precios-de-vuelos_ML](https://github.com/cvaldesm1984/Prediccion-de-precios-de-vuelos_ML): **¿Qué hace que un billete de avión cueste más: la aerolínea, la clase, las escalas o la duración del vuelo?** Análisis exploratorio y modelos de regresión (regresión lineal y árbol de decisión, con optimización de hiperparámetros) para estimar el precio.
 
 ## 📫 Contacto
 
