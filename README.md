@@ -1,8 +1,12 @@
 # Hola, ¿qué tal? Soy César
 
+**Data Analyst · Business Intelligence · Tesorería y automatización**
+
 Estudié un grado de Técnico Superior en Operaciones Mineras, pasé más de 7 años en Caja Los Andes (Chile), primero en gestión de proyectos y luego en tesorería operacional, y ahí descubrí que lo que más disfrutaba era automatizar procesos y convertir datos en decisiones. Eso me llevó al Máster en Data Science & Business Analytics (IMF Business School / Universidad Católica de Ávila, 2025). Vivo en Madrid.
 
 Me interesan la analítica de negocio, la automatización y los modelos que se pueden explicar. Ahora mismo preparo la certificación **Microsoft PL-300 (Power BI Data Analyst)**.
+
+🔎 **Busco un puesto de analista de datos o de BI en Madrid.**
 
 *Data analyst based in Madrid with a background in treasury operations. Master's in Data Science & Business Analytics. I build explainable models, dashboards and process automations.*
 
@@ -40,12 +44,10 @@ Me interesan la analítica de negocio, la automatización y los modelos que se p
 
 | Proyecto | Qué es |
 |---|---|
+| [pipeline-bi-tickets](https://github.com/cvaldesm1984/pipeline-bi-tickets) | Pipeline BI de 58.564 tickets de soporte: ETL con Pentaho, modelo en estrella en MySQL y dashboard interactivo con SLA, prioridades y backlog. La versión revisada detecta y corrige un fallo de la primera, que perdía una cuarta parte de los tickets sin avisar. |
+| [recomendador-peliculas-llm](https://github.com/cvaldesm1984/recomendador-peliculas-llm) | Recomendador de películas que combina filtrado colaborativo (seis modelos comparados con el mismo protocolo; una red neuronal en TensorFlow/Keras como modelo elegido) con tres agentes LLM que interpretan lo que pides en lenguaje natural y explican la recomendación. Funciona con Anthropic, OpenAI, Gemini o sin LLM. App en Streamlit y tests. |
 | [TFM-MOOX](https://github.com/cvaldesm1984/TFM-MOOX) | Trabajo de fin de máster. Analiza la relación entre hábitos de escucha musical y salud mental, y construye un prototipo de recomendador musical por estado de ánimo (K-Means, DBSCAN, Random Forest, XGBoost, SHAP y Streamlit). Documenta con rigor lo que los datos sí y no permiten concluir. |
 | [Generador-de-Turnos](https://github.com/cvaldesm1984/Generador-de-Turnos) | Generador de cuadrantes semanales para restauración, con motor de reglas (descansos, cobertura, horas extra), app web instalable y versión de terminal. Desarrollado con apoyo de IA generativa y **usado en dos restaurantes reales**. Los datos del repositorio son de ejemplo. |
-
-<!-- Añadir aquí cuando estén publicados:
-| [recomendador-peliculas-llm](https://github.com/cvaldesm1984/recomendador-peliculas-llm) | Recomendador de películas que combina filtrado colaborativo (SVD y red neuronal en TensorFlow) con agentes LLM que interpretan lo que el usuario pide en lenguaje natural y explican la recomendación. App en Streamlit. |
--->
 
 ## 📚 Ejercicios académicos
 
